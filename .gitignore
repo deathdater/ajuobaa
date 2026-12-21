@@ -1,0 +1,60 @@
+# Python & Virtual Environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.mobileprovision
+
+# Logs, Caches & Temporary Runtime Files
+*.log
+*.jsonl
+logs/
+cache/
+tmp/
+temp/
+.active_operation.lock
+
+# Local Model Weights, User Projects & Generated Outputs
+models/downloads/
+models/weights/
+*.safetensors
+*.gguf
+*.npz
+checkpoints/
+user_projects/
+exports/
+backups/
+demo_output/
+*.db
+*.db-wal
+*.db-shm
+*.mp4
+*.mov
+
+# Working Root Scratch Image (clean brand assets live in assets/branding/)
+Animated A Pencil Logo Icon.png
+
+# Packaging & Build Artifacts
+build/
+dist/
+*.spec
+*.dmg
+
+# macOS Metadata & External Volume AppleDouble Sidecars
+.DS_Store
+.AppleDouble
+.LSOverride
+._*

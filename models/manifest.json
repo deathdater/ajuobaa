@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0.0",
+  "models": [
+    {
+      "id": "qwen3-0.6b-mlx-4bit",
+      "repo_id": "lmstudio-community/Qwen3-0.6B-MLX-4bit",
+      "name": "Qwen3 0.6B (MLX 4-bit)",
+      "model_type": "llm",
+      "quantization": "4-bit",
+      "estimated_ram_mb": 650,
+      "estimated_disk_mb": 420,
+      "context_length": 4096,
+      "license": "Apache-2.0",
+      "attribution": "Qwen Team / LM Studio Community MLX conversion",
+      "status": "recommended",
+      "optional": false,
+      "notes": "Primary compact local language model for story analysis, scene breakdown, and shot planning on Apple Silicon M1 16 GB."
+    },
+    {
+      "id": "smolvlm-500m-mlx",
+      "repo_id": "mlx-community/SmolVLM-500M-Instruct-bf16",
+      "name": "SmolVLM 500M Instruct (Optional Vision)",
+      "model_type": "vlm",
+      "quantization": "bf16",
+      "estimated_ram_mb": 1200,
+      "estimated_disk_mb": 1000,
+      "context_length": 2048,
+      "license": "Apache-2.0",
+      "attribution": "HuggingFaceTB / MLX Community",
+      "status": "experimental_phase7",
+      "optional": true,
+      "notes": "Optional compact vision-language model scheduled for verification in Phase 7."
+    }
+  ]
+}

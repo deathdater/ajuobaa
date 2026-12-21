@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Ajuobaa Symbol">
+  <defs>
+    <linearGradient id="ajGold" x1="0%" y1="100%" x2="85%" y2="0%">
+      <stop offset="0%" stop-color="#EA580C"/>
+      <stop offset="50%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#FDE047"/>
+    </linearGradient>
+    <linearGradient id="ajFilm" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.45"/>
+    </linearGradient>
+  </defs>
+  <!-- Cel filmstrip motion arc -->
+  <path d="M18 76 C12 46, 54 28, 108 46" fill="none" stroke="url(#ajFilm)" stroke-width="11" stroke-linecap="round"/>
+  <path d="M18 76 C12 46, 54 28, 108 46" fill="none" stroke="#93C5FD" stroke-width="7" stroke-dasharray="2 8" stroke-linecap="butt" opacity="0.55"/>
+  <!-- Dynamic brushstroke 'A' -->
+  <path d="M26 106 L59 24 C62 17, 68 17, 71 24 L98 98" fill="none" stroke="url(#ajGold)" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Expressive crossbar & baseline flourish -->
+  <path d="M24 106 C42 74, 72 64, 96 68" fill="none" stroke="url(#ajGold)" stroke-width="10" stroke-linecap="round"/>
+  <path d="M32 108 Q66 100 104 106" fill="none" stroke="#FBBF24" stroke-width="4" stroke-linecap="round" opacity="0.85"/>
+  <!-- Motion counter play prism -->
+  <polygon points="58,52 58,68 72,60" fill="#FEF08A"/>
+  <!-- Animator pencil nib & creative spark -->
+  <polygon points="94,94 103,92 97,106" fill="#1E293B" stroke="#FDE047" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M96 20 L98.5 27.5 L106 30 L98.5 32.5 L96 40 L93.5 32.5 L86 30 L93.5 27.5 Z" fill="#FDE047"/>
+</svg>

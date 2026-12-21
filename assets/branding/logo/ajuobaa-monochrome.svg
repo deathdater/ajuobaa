@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 128" width="420" height="128" role="img" aria-label="Ajuobaa Monochrome Logo">
+  <path d="M22 76 C18 50, 54 32, 104 48" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round" opacity="0.45"/>
+  <path d="M30 102 L59 28 C62 21, 68 21, 71 28 L96 96" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round"/>
+  <path d="M28 102 C45 73, 71 64, 94 68" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round"/>
+  <polygon points="58,53 58,67 71,60" fill="currentColor"/>
+  <path d="M94 22 L96 28 L102 30 L96 32 L94 38 L92 32 L86 30 L92 28 Z" fill="currentColor"/>
+  <text x="130" y="82" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="-0.5" fill="currentColor">Ajuobaa</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 128" width="460" height="128" role="img" aria-label="Ajuobaa Light Background Logo">
+  <defs>
+    <linearGradient id="ajLightGold" x1="0%" y1="100%" x2="85%" y2="0%">
+      <stop offset="0%" stop-color="#C2410C"/>
+      <stop offset="55%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+  <path d="M22 76 C18 50, 54 32, 104 48" fill="none" stroke="#1D4ED8" stroke-width="9" stroke-linecap="round" opacity="0.45"/>
+  <path d="M30 102 L59 28 C62 21, 68 21, 71 28 L96 96" fill="none" stroke="url(#ajLightGold)" stroke-width="12" stroke-linecap="round"/>
+  <path d="M28 102 C45 73, 71 64, 94 68" fill="none" stroke="url(#ajLightGold)" stroke-width="9" stroke-linecap="round"/>
+  <polygon points="58,53 58,67 71,60" fill="#B45309"/>
+  <path d="M94 22 L96 28 L102 30 L96 32 L94 38 L92 32 L86 30 L92 28 Z" fill="#D97706"/>
+  <text x="132" y="78" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="-0.5" fill="#0F172A">Ajuobaa</text>
+  <text x="134" y="103" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="600" letter-spacing="1.5" fill="#475569">2D ANIMATION STUDIO</text>
+</svg>

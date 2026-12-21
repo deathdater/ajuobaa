@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 128" width="460" height="128" role="img" aria-label="Ajuobaa Primary Logo">
+  <defs>
+    <linearGradient id="ajBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F226B"/>
+      <stop offset="65%" stop-color="#0B1540"/>
+      <stop offset="100%" stop-color="#2E1A5E"/>
+    </linearGradient>
+    <linearGradient id="ajStroke" x1="0%" y1="100%" x2="85%" y2="0%">
+      <stop offset="0%" stop-color="#EA580C"/>
+      <stop offset="52%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#FDE047"/>
+    </linearGradient>
+  </defs>
+  <!-- Squircle Brand Badge -->
+  <rect x="8" y="8" width="112" height="112" rx="26" fill="url(#ajBg)" stroke="#2563EB" stroke-width="1.5"/>
+  <path d="M24 76 C20 50, 54 34, 102 48" fill="none" stroke="#60A5FA" stroke-width="8" stroke-linecap="round" opacity="0.5"/>
+  <path d="M32 100 L60 30 C62.5 24, 67.5 24, 70 30 L94 94" fill="none" stroke="url(#ajStroke)" stroke-width="11" stroke-linecap="round"/>
+  <path d="M30 100 C46 72, 70 64, 92 68" fill="none" stroke="url(#ajStroke)" stroke-width="8.5" stroke-linecap="round"/>
+  <polygon points="59,54 59,67 71,60.5" fill="#FEF08A"/>
+  <path d="M92 24 L94 30 L100 32 L94 34 L92 40 L90 34 L84 32 L90 30 Z" fill="#FDE047"/>
+  <!-- Wordmark -->
+  <text x="142" y="76" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif" font-size="52" font-weight="700" letter-spacing="-0.5" fill="#F8FAFC">Ajuobaa</text>
+  <text x="144" y="102" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="500" letter-spacing="1.6" fill="#93C5FD">BRING STORIES TO LIFE</text>
+</svg>

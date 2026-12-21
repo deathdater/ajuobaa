@@ -1,0 +1,63 @@
+{
+  "brand": "Ajuobaa",
+  "tagline_primary": "Bring Stories to Life.",
+  "tagline_secondary": "Your imagination. Your drawings. Your animation.",
+  "version": "1.0.0",
+  "palette": {
+    "brand_primary": "#1E3A8A",
+    "brand_secondary": "#0B1540",
+    "creative_spark_amber": "#F59E0B",
+    "creative_spark_gold": "#FDE047",
+    "creative_flame": "#EA580C",
+    "cel_cobalt": "#2563EB",
+    "cel_sky": "#60A5FA"
+  },
+  "semantic_tokens": {
+    "dark": {
+      "brand_primary": "#2563EB",
+      "brand_secondary": "#F59E0B",
+      "accent": "#3B82F6",
+      "accent_hover": "#60A5FA",
+      "bg_main": "#141720",
+      "bg_sidebar": "#10131B",
+      "bg_inspector": "#181C26",
+      "bg_canvas_surround": "#0D1017",
+      "bg_timeline": "#161A23",
+      "bg_elevated": "#1F2432",
+      "bg_input": "#12151E",
+      "text_primary": "#EFF2F8",
+      "text_secondary": "#B4BDD0",
+      "text_muted": "#7D879C",
+      "border_subtle": "#262C3C",
+      "border_strong": "#374055",
+      "selection_bg": "#1F366D",
+      "focus_ring": "#F59E0B",
+      "success": "#4ADE80",
+      "warning": "#FBBF24",
+      "error": "#F87171"
+    },
+    "light": {
+      "brand_primary": "#1D4ED8",
+      "brand_secondary": "#D97706",
+      "accent": "#2563EB",
+      "accent_hover": "#1D4ED8",
+      "bg_main": "#F5F6FA",
+      "bg_sidebar": "#EBEEF5",
+      "bg_inspector": "#F9FAFC",
+      "bg_canvas_surround": "#DFE4EE",
+      "bg_timeline": "#EEF1F7",
+      "bg_elevated": "#FFFFFF",
+      "bg_input": "#FFFFFF",
+      "text_primary": "#141824",
+      "text_secondary": "#434C5E",
+      "text_muted": "#6C768B",
+      "border_subtle": "#D4DAE6",
+      "border_strong": "#B6C0D2",
+      "selection_bg": "#DBEAFE",
+      "focus_ring": "#D97706",
+      "success": "#15803D",
+      "warning": "#B45309",
+      "error": "#B91C1C"
+    }
+  }
+}
